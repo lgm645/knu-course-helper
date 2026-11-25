@@ -1,0 +1,18 @@
+# Local credentials and runtime settings
+.env
+.env.*
+.env.txt
+knu_settings.json
+logs/
+*.log
+*.log.*
+*.timing.jsonl*
+
+# Python environment and generated files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local archive and recovery files
+*.zip
+안녕하세요_정리보관/
